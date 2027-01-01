@@ -1,1 +1,1 @@
-﻿{"compilerOptions":{"module":"commonjs","target":"ES2022","moduleResolution":"node","rootDir":"src","experimentalDecorators":true,"emitDecoratorMetadata":true,"esModuleInterop":true,"strict":true,"skipLibCheck":true,"outDir":"dist"},"include":["src/**/*.ts"]}
+﻿{"compilerOptions":{"module":"NodeNext","target":"ES2022","moduleResolution":"NodeNext","rootDir":"src","experimentalDecorators":true,"emitDecoratorMetadata":true,"esModuleInterop":true,"strict":true,"skipLibCheck":true,"outDir":"dist"},"include":["src/**/*.ts"]}
